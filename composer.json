@@ -1,6 +1,6 @@
 {
   "name": "crawlora/bbb",
-  "description": "Crawlora Better Business Bureau API client with 17 endpoints for business search, profiles, complaints, reviews, categories, and ScamTracker reports",
+  "description": "PHP client for Crawlora's hosted Better Business Bureau API. Access business search, profiles, complaints, reviews, categories, and ScamTracker reports.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -45,6 +45,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bbb-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-bbb",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bbb-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-bbb/blob/main/php/README.md"
   }
 }
